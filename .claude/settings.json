@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm -v)",
+      "Bash(node scripts/gen-llms.mjs)",
+      "Bash(npm run *)",
+      "Bash(npm install *)",
+      "Bash(node -e \"console.log\\('lucide-react', require\\('lucide-react/package.json'\\).version\\)\")",
+      "Bash(node -e \"const m=require\\('lucide-react'\\); ['Check','X','Search','Star','Trophy','CircleCheck','TriangleAlert','ArrowRight','ArrowUpRight','ExternalLink','Sparkles','MessagesSquare','Headset','PenLine','TrendingUp'].forEach\\(k=>console.log\\(k, k in m\\)\\);\")",
+      "Bash(perl -0pi -e 's/\\\\n\\\\s*icon: \"[^\"]*\",//g' lib/categories.ts)",
+      "WebFetch(domain:timezio.com)",
+      "WebFetch(domain:invoicecomposer.com)",
+      "WebFetch(domain:flywithbags.com)",
+      "WebFetch(domain:cloudpricingtool.com)"
+    ]
+  }
+}
